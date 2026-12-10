@@ -2,10 +2,10 @@
     1  hostname nfsserver 
     2  apt update 
     3  apt install nfs-server -y 
-    4  mkdir /datadir
-    5  chmod 777 /datadir
+    4  mkdir /pvdata
+    5  chmod 777 /pvdata
     6  vim /etc/exports  add the following entry 
-/datadir *(rw,sync) --- save the file 
+/pvdatar *(rw,sync) --- save the file 
 
     7  exportfs -r 
     8  exportfs
@@ -30,8 +30,8 @@ spec:
     - ReadWriteOnce 
   persistentVolumeReclaimPolicy: Recycle
   nfs:
-    path: /datadir
-    server: 172.31.14.235
+    path: /pvdata
+    server: nfsserverip
 # kubectl create -f pv.yml  
 # kubectl get pv 
 
