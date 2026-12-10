@@ -4,8 +4,8 @@
     3  apt install nfs-server -y 
     4  mkdir /pvdata
     5  chmod 777 /pvdata
-    6  vim /etc/exports  add the following entry 
-/pvdatar *(rw,sync) --- save the file 
+    6   run the following command 
+echo "/pvdatar *(rw,sync)" >> /etc/exports 
 
     7  exportfs -r 
     8  exportfs
