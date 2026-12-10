@@ -5,7 +5,7 @@
     4  mkdir /pvdata
     5  chmod 777 /pvdata
     6   run the following command 
-echo "/pvdatar *(rw,sync)" >> /etc/exports 
+echo "/pvdata *(rw,sync)" >> /etc/exports 
 
     7  exportfs -r 
     8  exportfs
